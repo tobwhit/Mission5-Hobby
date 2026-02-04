@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "My Services";
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>If you're interested in learning about 3D Printing, it will cost you a pretty penny.</p>
+<form>
+    <label>How many hours do you need from me?</label>
+    <input id="numHours" type="number" min="0"/>
+    <br/>
+    <br/>
+    <label>How much I charge per hour: </label>
+    <input id="numPrice" type="number" disabled value="56473847463839">
+    <br/>
+    <br/>
+    <input id="btnSubmit" type="button" value="Calculate">
+</form>
+<br/>
+<label>$</label>
+<input id="numTotal" type="number" disabled>
